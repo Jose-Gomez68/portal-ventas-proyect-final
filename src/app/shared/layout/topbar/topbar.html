@@ -1,0 +1,44 @@
+<header class="topbar">
+  <div class="topbar__left">
+    <button
+      type="button"
+      class="topbar__menu"
+      aria-label="Abrir menú"
+      (click)="openMenu()"
+    >
+      <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+    </button>
+
+    <span class="topbar__mobile-brand">Portal Ventas</span>
+
+    <!-- <label class="topbar__search">
+      <span class="material-symbols-outlined" aria-hidden="true">search</span>
+      <input
+        type="search"
+        placeholder="Buscar producto o código..."
+        aria-label="Buscar producto o código"
+      >
+    </label> -->
+  </div>
+
+  <div class="topbar__actions">
+    <button
+      type="button"
+      class="topbar__notification"
+      aria-label="Notificaciones, 4 alertas de inventario"
+    >
+      <span class="material-symbols-outlined" aria-hidden="true">notifications</span>
+      <span class="topbar__badge" aria-hidden="true">4</span>
+    </button>
+
+    <span class="topbar__divider" aria-hidden="true"></span>
+
+    <div class="topbar__profile">
+      <span class="topbar__avatar" aria-hidden="true">CM</span>
+      <div class="topbar__identity">
+        <strong>Carlos Mendoza</strong>
+        <span>Administrador</span>
+      </div>
+    </div>
+  </div>
+</header>

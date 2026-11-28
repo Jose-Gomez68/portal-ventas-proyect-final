@@ -1,0 +1,67 @@
+<button
+  type="button"
+  class="sidebar-backdrop"
+  [class.sidebar-backdrop--visible]="mobileOpen()"
+  aria-label="Cerrar menú"
+  (click)="close()"
+></button>
+
+<aside
+  class="sidebar"
+  [class.sidebar--open]="mobileOpen()"
+  aria-label="Navegación principal"
+>
+  <div class="sidebar__top">
+    <div class="sidebar__brand-row">
+      <a class="sidebar__brand" href="/" aria-label="Ir al dashboard">
+        <span class="sidebar__brand-icon" aria-hidden="true">
+          <span class="material-symbols-outlined">inventory_2</span>
+        </span>
+        <span class="sidebar__brand-name">Portal Ventas</span>
+      </a>
+
+      <button
+        type="button"
+        class="sidebar__close"
+        aria-label="Cerrar menú"
+        (click)="close()"
+      >
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <nav class="sidebar__nav" aria-label="Menú principal">
+      <a class="sidebar__link sidebar__link--active" href="/" aria-current="page">
+        <span class="material-symbols-outlined" aria-hidden="true">dashboard</span>
+        <span>Dashboard</span>
+      </a>
+      <a class="sidebar__link" href="/productos">
+        <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+        <span>Productos</span>
+      </a>
+      <a class="sidebar__link" href="/categorias">
+        <span class="material-symbols-outlined" aria-hidden="true">category</span>
+        <span>Categorías</span>
+      </a>
+      <a class="sidebar__link" href="/inventario">
+        <span class="material-symbols-outlined" aria-hidden="true">fact_check</span>
+        <span>Inventario</span>
+      </a>
+      <a class="sidebar__link" href="/movimientos">
+        <span class="material-symbols-outlined" aria-hidden="true">swap_horiz</span>
+        <span>Movimientos</span>
+      </a>
+      <a class="sidebar__link" href="/configuracion">
+        <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+        <span>Configuración</span>
+      </a>
+    </nav>
+  </div>
+
+  <div class="sidebar__footer">
+    <div class="sidebar__plan">
+      <strong>Plan Negocio</strong>
+      <span>Sucursal Centro · MXN</span>
+    </div>
+  </div>
+</aside>
