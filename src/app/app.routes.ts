@@ -1,3 +1,12 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { Categorias } from './features/Categorias/Categorias';
+
+export const routes: Routes = [
+
+  {
+    path: 'categorias',
+    component: Categorias
+    },
+
+];
