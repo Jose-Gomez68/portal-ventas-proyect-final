@@ -26,11 +26,29 @@
     </div>
 </div>
 </header>
-        <div class="search-bar">
-            <input type="text" placeholder="Buscar...">
-            <button>Buscar</button>
+<main class="contenido-categorias">
+    <section class="contenedor-principal">
+        <div class="titulo-lista">
+            <h2>Lista de Categorías</h2>
         </div>
-    <h1>Gestión de Categorías</h1>
-    <h2>Bienvenido a la sección de Categorias</h2>
+        <div class="busqueda">
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar...">
+            <button>Buscar</button>
+            </div>
+        </div>
+        <div class="filtros">
+            <label for="filtro-estado">Filtrar por estado:</label>
+            <select id="filtro-estado">
+                <option value="todos">Todos</option>
+                <option value="activos">Activos</option>
+                <option value="inactivos">Inactivos</option>
+            </select>
+        </div>
+        <div class="tabla-categorias">
+            <!-- Aquí irán los registros -->
+        </div>
+    </section>
+</main>
 </body>
 </html>
