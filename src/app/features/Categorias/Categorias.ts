@@ -12,5 +12,5 @@ export class Categorias {
   toggleMenu(): void {
     this.isMenuActive = !this.isMenuActive;
   }
-
+ 
 }
