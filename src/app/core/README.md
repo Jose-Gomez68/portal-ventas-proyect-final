@@ -1,4 +1,3 @@
-# Core
 
 Firebase se inicializa una sola vez en `app.config.ts`; las opciones web del
 proyecto están en `src/environments/environment.ts`. Los servicios de cada

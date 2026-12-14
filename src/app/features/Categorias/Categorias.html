@@ -4,9 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Categorias</title>
+    <link rel="stylesheet" href="Categorias.css">
 </head>
 <body>
- <h1>Categorias</h1>
- <h2>Bienvenido a la sección de Categorias</h2>
+<header>
+        <div class="logo">
+            <h1>Gestión de Categorías</h1>
+        </div>
+<div class="opciones-container">
+    <button class="opciones-btn" (click)="toggleMenu()">
+        Opciones ⋮
+    </button>
+    <div class="menu" [class.active]="isMenuActive">
+        <ul>
+            <li><button>Crear</button></li>
+            <li><button>Editar</button></li>
+            <li><button>Ver detalles</button></li>
+            <li><button>Activar / Desactivar</button></li>
+            <li><button>Eliminar</button></li>
+        </ul>
+    </div>
+</div>
+</header>
+<main class="contenido-categorias">
+    <section class="contenedor-principal"><div class="filtros-grid">
+    <div class="campo">
+        <h3>Nombre del Producto</h3>
+        <input type="text" placeholder="Inserta el Nombre...">
+    </div>
+    <div class="campo">
+        <h3>Categoría</h3>
+        <select id="filtro-categoria">
+            <option value="todos">Todos</option>
+            <option value="carnes">Carnes</option>
+            <option value="lacteos">Lácteos</option>
+            <option value="bebidas">Bebidas</option>
+        </select>
+    </div>
+    <div class="campo">
+        <h3>Código del Producto</h3>
+        <input type="text" placeholder="Inserta el Código...">
+    </div>
+    <div class="campo">
+        <h3>Fecha</h3>
+        <input type="date" id="fecha" name="fecha">
+    </div>
+</div>
+    </section>
+</main>
 </body>
 </html>

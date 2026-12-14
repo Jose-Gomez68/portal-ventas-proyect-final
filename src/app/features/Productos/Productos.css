@@ -1,0 +1,38 @@
+body{
+    overflow-x:hidden;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.TextoInicio{
+    text-align:center;
+    margin-top:20px;
+}
+.TextoInicio1 h1{
+    font-size: clamp(1.8rem, 5vw, 4.375rem);
+    color:#0e3e9d;
+    text-shadow: 2px 2px 4px #000000;
+}
+.TextoInicio1 h2{
+    overflow-wrap: break-word;
+    word-wrap: break-word; 
+    font-size: clamp(1rem, 2vw, 3rem);
+    color:#37020a;
+    text-shadow: 2px 2px 4px #000000;
+}
+.TextoInicio1 h3{
+    font-size: clamp(1.4rem, 3vw, 2.5rem);
+    color:#d4af37;
+    text-shadow: 2px 2px 4px #000000;
+}
+.TextoInicio1 h4{
+    font-size: clamp(1.1rem, 2.5vw, 1.875rem);
+    color:#792626;
+    text-shadow: 2px 2px 4px #000000;
+}
+.TextoInicio1 h5{
+    font-size: clamp(1.1rem, 2.5vw, 1.875rem);
+    color:#ff0000;
+    text-shadow: 2px 2px 4px #000000;
+}
