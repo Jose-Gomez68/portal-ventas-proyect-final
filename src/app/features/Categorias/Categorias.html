@@ -27,27 +27,29 @@
 </div>
 </header>
 <main class="contenido-categorias">
-    <section class="contenedor-principal">
-        <div class="titulo-lista">
-            <h2>Lista de Categorías</h2>
-        </div>
-        <div class="busqueda">
-            <div class="search-bar">
-                <input type="text" placeholder="Buscar...">
-            <button>Buscar</button>
-            </div>
-        </div>
-        <div class="filtros">
-            <label for="filtro-estado">Filtrar por estado:</label>
-            <select id="filtro-estado">
-                <option value="todos">Todos</option>
-                <option value="activos">Activos</option>
-                <option value="inactivos">Inactivos</option>
-            </select>
-        </div>
-        <div class="tabla-categorias">
-            <!-- Aquí irán los registros -->
-        </div>
+    <section class="contenedor-principal"><div class="filtros-grid">
+    <div class="campo">
+        <h3>Nombre del Producto</h3>
+        <input type="text" placeholder="Inserta el Nombre...">
+    </div>
+    <div class="campo">
+        <h3>Categoría</h3>
+        <select id="filtro-categoria">
+            <option value="todos">Todos</option>
+            <option value="carnes">Carnes</option>
+            <option value="lacteos">Lácteos</option>
+            <option value="bebidas">Bebidas</option>
+        </select>
+    </div>
+    <div class="campo">
+        <h3>Código del Producto</h3>
+        <input type="text" placeholder="Inserta el Código...">
+    </div>
+    <div class="campo">
+        <h3>Fecha</h3>
+        <input type="date" id="fecha" name="fecha">
+    </div>
+</div>
     </section>
 </main>
 </body>
